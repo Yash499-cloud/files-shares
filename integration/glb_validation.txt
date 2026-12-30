@@ -1,0 +1,6 @@
+VALID car_01_lod0 meshes=110 tris=25020 materials=14 images=[('car_01_cluster_display', (512, 256)), ('car_01_livery_red_yellow', (1024, 1024))] size_xyz=[2.05, 4.832, 1.101] wheels=['Wheel_FL', 'Wheel_FR', 'Wheel_RL', 'Wheel_RR']
+VALID car_01_lod1 meshes=65 tris=10230 materials=10 images=[('car_01_livery_red_yellow', (1024, 1024))] size_xyz=[2.05, 4.821, 1.098] wheels=['Wheel_FL.001', 'Wheel_FR.001', 'Wheel_RL.001', 'Wheel_RR.001']
+VALID car_01_lod2 meshes=42 tris=3838 materials=4 images=[('car_01_livery_red_yellow', (1024, 1024))] size_xyz=[2.057, 4.64, 1.1] wheels=['Wheel_FL.002', 'Wheel_FR.002', 'Wheel_RL.002', 'Wheel_RR.002']
+VALID car_02_lod0 meshes=142 tris=27860 materials=15 images=[('car_02_cluster_display', (512, 256)), ('car_02_livery_black_blue', (1024, 1024))] size_xyz=[2.1, 4.802, 1.263] wheels=['Wheel_FL', 'Wheel_FR', 'Wheel_RL', 'Wheel_RR']
+VALID car_02_lod1 meshes=85 tris=11146 materials=11 images=[('car_02_livery_black_blue', (1024, 1024))] size_xyz=[2.1, 4.801, 1.219] wheels=['Wheel_FL.001', 'Wheel_FR.001', 'Wheel_RL.001', 'Wheel_RR.001']
+VALID car_02_lod2 meshes=54 tris=3878 materials=4 images=[('car_02_livery_black_blue', (1024, 1024))] size_xyz=[2.107, 4.47, 1.221] wheels=['Wheel_FL.002', 'Wheel_FR.002', 'Wheel_RL.002', 'Wheel_RR.002']
