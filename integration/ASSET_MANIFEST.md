@@ -47,6 +47,6 @@ Every file in the repository (size in bytes, SHA-256 prefix).
 
 ## Packages (created after this manifest)
 
-- `packages/car_01_exotic_final.zip` — 11136580 bytes
-- `packages/car_02_track_final.zip` — 6475658 bytes
-- `packages/coastal_open_world_vehicles_v1.zip` — 21231561 bytes
+- `packages/car_01_exotic_final.zip` — 11136689 bytes
+- `packages/car_02_track_final.zip` — 6475767 bytes
+- `packages/coastal_open_world_vehicles_v1.zip` — 21231670 bytes
